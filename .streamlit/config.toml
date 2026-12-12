@@ -1,0 +1,14 @@
+# Sitenin renkleri ve yazı tipleri (gece gökyüzü teması)
+
+[theme]
+base = "dark"
+primaryColor = "#C084FC"
+backgroundColor = "#0B0618"
+secondaryBackgroundColor = "#1C1235"
+textColor = "#F5EDFF"
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+headingFont = "Playfair Display:https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap"
+baseRadius = "large"
+
+[client]
+toolbarMode = "minimal"
